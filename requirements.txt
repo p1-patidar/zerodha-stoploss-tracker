@@ -1,0 +1,17 @@
+Jinja2
+kiteconnect==5.0.1
+numpy
+packaging
+pandas
+pillow
+plotly
+pyotp
+python-dotenv
+pytz
+requests==2.32.3
+scipy
+six
+urllib3==2.3.0
+websocket-client
+Werkzeug
+wheel==0.45.1

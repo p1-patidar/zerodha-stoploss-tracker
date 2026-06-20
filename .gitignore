@@ -1,0 +1,21 @@
+# Secrets / credentials — never commit these
+.env
+service_account.json
+service.json
+*.key
+*.pem
+access_token.txt
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Tooling / OS
+.idea/
+.vscode/
+.DS_Store
+*.log
